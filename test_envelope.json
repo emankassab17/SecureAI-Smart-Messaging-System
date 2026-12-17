@@ -1,0 +1,15 @@
+{
+  "app": "SecureAI",
+  "version": 1,
+  "created": "2026-12-04T16:28:37",
+  "risk": {
+    "score": 56,
+    "level": "High"
+  },
+  "scheme": "Layered: AES-256-GCM (password) + hybrid RSA-2048",
+  "payload": {
+    "wrapped_key": "mX+zvEEkMqDEpwZT7HPkOEnaXlrJ3GBpXd+NY9QhlPKzsemNhYo83HPxUrkrr0uxz784AaRf3WlubHpQlpaRlWcyl0CG14Sp4IU8fnJBYggueWMGvj3mz0riz92Wfjz+NKMyZdK8RnUewxScqAR+MeYrlfdvMUuzmIFpbZcVM4IleC0KDZ3Xt13eXJqrr6GLa6ui/os8tEe+3dIWPx4147SQqtLfkQMEixi/5cyXwE80RYVYn0+130isBuhXtLZuTmxHV4BCo5FxH9lBE06FRub1WC2U3pnWQSf21Oehq+Qeuumn4gQV9Rgvyv0BJSwzvYq3SHlr9qgf+CI/JEkZew==",
+    "ciphertext": "1xcSM8z2RvI69nPALUbl2pcAmF/ZMHN2JQMAAKhuY2widfgzKPDoA0UPK7yazml8n7AS0iO67cPiyIRXv4HuvdvBCe9iCkpXR+ZcHJmzitGJ7UMNXamqY5vb8VepbQzwrWRlpJMKQiTMHZy8D6viq2GLCIkjz3K1"
+  },
+  "sha256": "a7990f6bd28fb64cc1901bd27ad899846ab904a6613d732fef1805570d934458"
+}

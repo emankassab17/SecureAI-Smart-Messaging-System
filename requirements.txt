@@ -1,0 +1,5 @@
+PySide6
+cryptography
+scikit-learn
+pandas
+joblib
